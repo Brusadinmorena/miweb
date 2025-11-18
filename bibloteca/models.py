@@ -10,7 +10,7 @@ class Libro(models.Model):
         return f'{self.titulo}-{self.autor}'
 
 class Alumno(models.Model):
-    nombre = models.CharField(max_length=100)
+    nombre = models.CharField(max_length=200)
     curso = models.CharField(max_length=50)
     edad = models.IntegerField()
 
